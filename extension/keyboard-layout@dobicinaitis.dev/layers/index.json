@@ -1,0 +1,17 @@
+{
+  "aspect": 2.4758114547656325,
+  "layers": [
+    {
+      "name": "Base",
+      "file": "base.svg"
+    },
+    {
+      "name": "Lower",
+      "file": "lower.svg"
+    },
+    {
+      "name": "Raise",
+      "file": "raise.svg"
+    }
+  ]
+}

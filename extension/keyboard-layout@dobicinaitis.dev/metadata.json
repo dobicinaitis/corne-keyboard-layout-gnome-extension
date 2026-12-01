@@ -1,0 +1,8 @@
+{
+  "uuid": "keyboard-layout@dobicinaitis.dev",
+  "name": "Keyboard Layout Overlay",
+  "description": "Press a shortcut (default Super+K) to pop up the Base, Lower and Raise layers of a Corne keyboard. Keys: Esc/Q close, 1-3 focus a layer, A shows all, Left/Right cycle.",
+  "shell-version": ["49", "50"],
+  "settings-schema": "org.gnome.shell.extensions.keyboard-layout",
+  "version": 1
+}

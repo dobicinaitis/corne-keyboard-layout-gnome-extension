@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.keyboard-layout"
+          path="/org/gnome/shell/extensions/keyboard-layout/">
+    <key name="toggle-overlay" type="as">
+      <default><![CDATA[['<Super>k']]]></default>
+      <summary>Toggle the keyboard layout overlay</summary>
+    </key>
+    <key name="span-monitors" type="b">
+      <default>true</default>
+      <summary>Centre the overlay across two side-by-side monitors</summary>
+    </key>
+  </schema>
+</schemalist>

@@ -1,0 +1,32 @@
+{
+  "_comment": "Placeholder layers. Each layer lists 42 keys in ZMK order: 3 rows x (6 left + 6 right), then 3 left thumbs, then 3 right thumbs. '▽' = transparent, '' = empty, leading '@' = layer key (highlighted), '\\n' = second line.",
+  "layers": [
+    {
+      "name": "Base",
+      "keys": [
+        "Tab", "Q", "W", "E", "R", "T",     "Y", "U", "I", "O", "P", "Bksp",
+        "Ctrl", "A", "S", "D", "F", "G",    "H", "J", "K", "L", ";", "'",
+        "Shift", "Z", "X", "C", "V", "B",   "N", "M", ",", ".", "/", "Esc",
+        "GUI", "@Lower", "Space",           "Enter", "@Raise", "Alt"
+      ]
+    },
+    {
+      "name": "Lower",
+      "keys": [
+        "Tab", "1", "2", "3", "4", "5",     "6", "7", "8", "9", "0", "Bksp",
+        "Ctrl", "▽", "▽", "▽", "▽", "▽",    "←", "↓", "↑", "→", "▽", "▽",
+        "Shift", "▽", "▽", "▽", "▽", "▽",   "▽", "▽", "▽", "▽", "▽", "▽",
+        "▽", "@Lower", "▽",                 "▽", "▽", "▽"
+      ]
+    },
+    {
+      "name": "Raise",
+      "keys": [
+        "Tab", "!", "@", "#", "$", "%",     "^", "&", "*", "(", ")", "Bksp",
+        "Ctrl", "▽", "▽", "▽", "▽", "▽",    "-", "=", "[", "]", "\\", "`",
+        "Shift", "▽", "▽", "▽", "▽", "▽",   "▽", "▽", "▽", "▽", "▽", "▽",
+        "▽", "▽", "▽",                      "▽", "@Raise", "▽"
+      ]
+    }
+  ]
+}

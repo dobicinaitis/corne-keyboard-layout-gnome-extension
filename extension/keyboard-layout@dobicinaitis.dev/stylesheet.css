@@ -1,0 +1,26 @@
+.kbl-overlay {
+    background-color: rgba(10, 10, 12, 0.72);
+}
+
+.kbl-card {
+    spacing: 6px;
+}
+
+.kbl-layer-title {
+    color: rgba(255, 255, 255, 0.92);
+    font-size: 15px;
+    font-weight: bold;
+    text-align: center;
+    padding-top: 4px;
+}
+
+.kbl-layer-title-dim {
+    color: rgba(255, 255, 255, 0.55);
+}
+
+.kbl-hint {
+    color: rgba(255, 255, 255, 0.55);
+    font-size: 12px;
+    text-align: center;
+    padding-top: 6px;
+}
